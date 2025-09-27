@@ -1,27 +1,32 @@
 "use client"
+
 import Link from "next/link"
 import Image from "next/image"
 import { useState } from "react"
+
+
 export default function Header(){
     const [menuOpen, setMenuOpen] = useState(false)
     return(
         <header className={`flex min-h-[56px] border-b transition-all duration-300 border-gray-200 shadow items-center px-5 py-3 ${menuOpen && "flex-col"}`}>
             <nav className={`flex justify-between w-full flex-wrap`}>
-            <Link href="/" className="text-xl md:text-2xl lg:text-3xl font-mono">MyCerti</Link>
+            <Link href="/" className="h-fit self-center">
+            <Image className="w-[70px] md:w-[100px]" width={100} height={0} src={"/logoo.svg"} alt="logo"></Image>
+            </Link>
 
-             <div className={`center hidden md:flex gap-5 items-center`}>
-                <Link href={"/"}>Case Studies</Link>
-                <Link href={"/"}>Demo Tools</Link>
-                <Link href={"/"}>API Documentation</Link>
-                <Link href={"/"}>Pricing</Link>
+             <div className={`center hidden md:flex gap-6 items-center`}>
+                <Link className="hover:text-gray-500" href={"/"}>Case Studies</Link>
+                <Link className="hover:text-gray-500" href={"/"}>Demo Tools</Link>
+                <Link className="hover:text-gray-500" href={"/"}>API Documentation</Link>
+                <Link className="hover:text-gray-500" href={"/"}>Pricing</Link>
              </div>
 
              <div className="signUpContainers flex gap-3  items-center">
-                <Link href={"/"} className="px-3 rounded-full border text-sm py-2 hidden border-gray-200 md:flex items-center gap-2 hover:shadow-xl hover:scale-105 transition duration-200">
+                <Link href={"/"} className="px-3 rounded-full border text-xs py-2 hidden border-gray-200 md:flex items-center gap-2 hover:shadow-xl hover:scale-105 transition duration-200">
                 <Image width={20} height={20} src="/logo.png" alt="" />
                 Join with Google
                 </Link>
-                <div className="wrapper flex gap-5">
+                <div className="wrapper gap-5 md:gap-0 flex">
                 <Link href={"/"} className="bg-gradient-to-br flex items-center justify-center from-blue-400 to-blue-600 py-1 px-3 rounded-md text-white hover:scale-105 transition duration-200">Sign up</Link>
                 <button className={`${menuOpen ? "hidden": "block"}`} onClick={()=>{setMenuOpen(!menuOpen)}}>
                 <svg className="w-5 md:hidden" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><path d="M0 96C0 78.3 14.3 64 32 64l384 0c17.7 0 32 14.3 32 32s-14.3 32-32 32L32 128C14.3 128 0 113.7 0 96zM0 256c0-17.7 14.3-32 32-32l384 0c17.7 0 32 14.3 32 32s-14.3 32-32 32L32 288c-17.7 0-32-14.3-32-32zM448 416c0 17.7-14.3 32-32 32L32 448c-17.7 0-32-14.3-32-32s14.3-32 32-32l384 0c17.7 0 32 14.3 32 32z"/></svg>
@@ -34,12 +39,12 @@ export default function Header(){
              </div>
             </nav>
 
-             <div className={`center gap-5 items-center w-full mt-4 ${menuOpen ? "flex flex-col self-start items-start": "hidden"}`}>
-                <Link className="bg-gray-100 w-full" href={"/"}>Case Studies</Link>
-                <Link className="bg-gray-100 w-full" href={"/"}>Demo Tools</Link>
-                <Link className="bg-gray-100 w-full" href={"/"}>API Documentation</Link>
-                <Link className="bg-gray-100 w-full" href={"/"}>Pricing</Link>
-                  <Link href={"/"} className="px-3 rounded-full border text-sm py-2 self-center border-gray-200 flex items-center gap-2 hover:shadow-xl hover:scale-105 transition duration-200">
+             <div className={`center gap-5 items-center w-full mt-5 ${menuOpen ? "flex flex-col self-start items-start": "hidden"}`}>
+                <Link className="w-full" href={"/"}>Case Studies</Link>
+                <Link className="w-full" href={"/"}>Demo Tools</Link>
+                <Link className="w-full" href={"/"}>API Documentation</Link>
+                <Link className="w-full" href={"/"}>Pricing</Link>
+                  <Link href={"/"} className="px-3 mt-2 rounded-full border text-sm py-2 self-center border-gray-200 flex items-center gap-2 hover:shadow-xl hover:scale-105 transition duration-200">
                 <Image width={20} height={20} src="/logo.png" alt="" />
                 <p>Join with Google</p>
                 
