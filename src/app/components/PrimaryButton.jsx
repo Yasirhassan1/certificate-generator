@@ -1,0 +1,5 @@
+export default function PrimaryButton({text}){
+    return(
+        <button className="px-6 py-3 font-semibold rounded-lg bg-gradient-to-br text-xl from-blue-400 to-purple-400 text-white cursor-pointer hover:bg-gradient-to-br hover:from-purple-400 hover:to-blue-400 transition-all duration-200">{text}</button>
+    )
+}
