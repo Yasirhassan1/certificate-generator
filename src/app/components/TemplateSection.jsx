@@ -4,7 +4,7 @@ export default function TemplateSection(){
     function formSubmit(formData){
     const name = formData.get("name")
     const date = formData.get("date")
-    const signature = formData.get("signature")
+    const sigature = formData.get("signature")
     
     alert(date)
     }
