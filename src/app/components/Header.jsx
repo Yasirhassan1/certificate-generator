@@ -8,7 +8,7 @@ import { useState } from "react"
 export default function Header(){
     const [menuOpen, setMenuOpen] = useState(false)
     return(
-        <header className={`flex min-h-[56px] border-b fixed bg-white w-full  z-50 transition-all duration-300 border-gray-200 shadow items-center px-5 py-3 ${menuOpen && "flex-col"}`}>
+        <header className={`flex min-h-[56px] border-b fixed bg-white w-full  z-50 transition-all duration-300 border-gray-200 shadow items-center px-5 py-3 ${menuOpen && "flex-col"}`} onScroll={()=>{setMenuOpen(false)}}>
             <nav className={`flex justify-between w-full flex-wrap`}>
             <Link href="/" className="h-fit self-center">
             <Image className="w-[70px] md:w-[100px]" width={100} height={0} src={"/logoo.svg"} alt="logo"></Image>
