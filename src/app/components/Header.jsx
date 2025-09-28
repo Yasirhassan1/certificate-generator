@@ -15,19 +15,19 @@ export default function Header(){
             </Link>
 
              <div className={`center hidden md:flex gap-6 items-center`}>
-                <Link className="hover:text-gray-500" href={"/"}>Case Studies</Link>
-                <Link className="hover:text-gray-500" href={"/"}>Demo Tools</Link>
-                <Link className="hover:text-gray-500" href={"/"}>API Documentation</Link>
-                <Link className="hover:text-gray-500" href={"/"}>Pricing</Link>
+                <Link className="hover:text-[var(--primaryColor)]" href={"/"}>Case Studies</Link>
+                <Link className="hover:text-[var(--primaryColor)]" href={"/"}>Demo Tools</Link>
+                <Link className="hover:text-[var(--primaryColor)]" href={"/"}>API Documentation</Link>
+                <Link className="hover:text-[var(--primaryColor)]" href={"/"}>Pricing</Link>
              </div>
 
              <div className="signUpContainers flex gap-3  items-center">
-                <Link href={"/"} className="px-3 rounded-full border text-xs py-2 hidden border-gray-200 md:flex items-center gap-2 hover:shadow-xl hover:scale-105 transition duration-200">
+                <Link href={"/"} className="px-3 rounded-full border text-xs py-2 hidden border-[#750EF7] md:flex items-center gap-2 hover:shadow-xl hover:scale-105 transition duration-200">
                 <Image width={20} height={20} src="/logo.png" alt="" />
                 Join with Google
                 </Link>
                 <div className="wrapper gap-5 md:gap-0 flex">
-                <Link href={"/"} className="bg-gradient-to-br flex items-center justify-center from-blue-400 to-blue-600 py-1 px-3 rounded-md text-white hover:scale-105 transition duration-200">Sign up</Link>
+                <Link href={"/"} className="bg-gradient-to-br flex items-center justify-center from-[var(--primaryColor)] to-purple-500 py-1 px-3 rounded-md text-white hover:scale-105 transition duration-200">Sign up</Link>
                 <button className={`${menuOpen ? "hidden": "block"}`} onClick={()=>{setMenuOpen(!menuOpen)}}>
                 <svg className="w-5 md:hidden" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><path d="M0 96C0 78.3 14.3 64 32 64l384 0c17.7 0 32 14.3 32 32s-14.3 32-32 32L32 128C14.3 128 0 113.7 0 96zM0 256c0-17.7 14.3-32 32-32l384 0c17.7 0 32 14.3 32 32s-14.3 32-32 32L32 288c-17.7 0-32-14.3-32-32zM448 416c0 17.7-14.3 32-32 32L32 448c-17.7 0-32-14.3-32-32s14.3-32 32-32l384 0c17.7 0 32 14.3 32 32z"/></svg>
                 </button>

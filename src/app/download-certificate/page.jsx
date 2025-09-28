@@ -63,7 +63,7 @@ async function handleDownload(){
             
 
         </div>
-    <button onClick={handleDownload} className="px-6 mx-auto py-3 font-semibold rounded-lg bg-gradient-to-br text-xl from-blue-400 to-purple-400 text-white cursor-pointer hover:bg-gradient-to-br hover:from-purple-400 hover:to-blue-400 transition-all duration-200">Download Now</button>
+    <button onClick={handleDownload} className="px-6 mx-auto py-3 font-semibold rounded-lg bg-gradient-to-br text-xl from-[#750EF7] to-purple-500 text-white cursor-pointer hover:bg-gradient-to-br hover:from-purple-400 hover:to-blue-400 transition-all duration-200">Download Now</button>
       </div>
     )
 }
