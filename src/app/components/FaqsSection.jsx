@@ -34,7 +34,7 @@ export default function FaqsSection(){
         },
     ]
     return(
-        <section className="flex flex-col mt-5">
+        <section className="flex flex-col mt-5 px-5">
         <h3 className="text-2xl md:text-3xl  lg:text-4xl font-bold self-center">Certicate Generator FAQS</h3>
         <p className="self-center text-center">Common questions about creating certificates</p>
 
