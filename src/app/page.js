@@ -9,7 +9,7 @@ export default function Home() {
   return (
     <>
     <Header/>
-    <main className="px-5 py-5 flex flex-col gap-10">
+    <main className="py-5 flex flex-col gap-10">
       <HeroSection/>
       <FeatureSection/>
       <TemplateSection/>

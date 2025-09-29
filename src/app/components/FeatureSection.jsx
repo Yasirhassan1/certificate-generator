@@ -21,7 +21,7 @@ export default function FeatureSection(){
 
     ]
     return(
-        <section className="bg-gray-100 flex flex-col gap-6 items-center py-10 px-4">
+        <section className="bg-gray-100 px-5 flex flex-col gap-6 items-center py-10">
         {
             features.map((cur, ind)=>{
                 return <div key={ind} className="wrap flex flex-col gap-2 text-center">

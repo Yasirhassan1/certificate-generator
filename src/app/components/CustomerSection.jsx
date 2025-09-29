@@ -79,7 +79,7 @@ export default function CustomerSection(){
        
     ]
     return(
-        <section className="flex flex-col gap-2.5 mt-4 items-center bg-gray-100 py-10">
+        <section className="flex flex-col gap-2.5 mt-4 items-center bg-gray-100 py-10 px-5">
             <h1 className="text-xl md:text-2xl lg:text-4xl font-bold">What our customers say</h1>
             <p>People love how great our product works and how we're always there to help</p>
         <div className="customerContainer  columns-1 gap-6 lg:columns-3 mx-4 sm:columns-2 space-y-6 xl:columns-4 mt-7">
