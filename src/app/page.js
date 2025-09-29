@@ -1,4 +1,5 @@
 import BulkGeneratorSection from "./components/BulkGeneratorSection";
+import CustomerSection from "./components/CustomerSection";
 import FaqsSection from "./components/FaqsSection";
 import FeatureSection from "./components/FeatureSection";
 import Header from "./components/Header";
@@ -14,7 +15,9 @@ export default function Home() {
       <TemplateSection/>
       <BulkGeneratorSection/>
       <FaqsSection/>
+      <CustomerSection/>
     </main>
+
     </>
     
   );

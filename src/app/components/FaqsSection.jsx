@@ -1,3 +1,5 @@
+import Faq from "./Faq"
+
 export default function FaqsSection(){
     const faqs = [
         {
@@ -39,10 +41,7 @@ export default function FaqsSection(){
         <div className="faqs flex flex-col gap-5 max-w-5xl self-center mt-12">
             {
                 faqs.map((cur, ind)=>{
-                    return <div key={ind} className="faq flex flex-col gap-2">
-                        <p className="font-semibold text-black text-lg">{cur.question}</p>
-                        <p className="text-gray-600">{cur.answer}</p>
-                    </div>
+                    return <Faq key={ind} question={cur.question} answer={cur.answer} />
                 })
             }
         </div>
