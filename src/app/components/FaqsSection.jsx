@@ -34,11 +34,11 @@ export default function FaqsSection(){
         },
     ]
     return(
-        <section className="flex flex-col mt-5 px-5">
-        <h3 className="text-2xl md:text-3xl  lg:text-4xl font-bold self-center">Certicate Generator FAQS</h3>
+        <section className="flex flex-col mt-5 px-5 bg-gray-100 py-12">
+        <h1 className="text-2xl md:text-3xl  lg:text-4xl font-bold self-center">Certicate Generator FAQS</h1>
         <p className="self-center text-center">Common questions about creating certificates</p>
 
-        <div className="faqs flex flex-col gap-5 max-w-5xl self-center mt-12">
+        <div className="faqs flex flex-col gap-4 max-w-3xl md:w-3xl self-center md:ml-10 mt-12">
             {
                 faqs.map((cur, ind)=>{
                     return <Faq key={ind} question={cur.question} answer={cur.answer} />
