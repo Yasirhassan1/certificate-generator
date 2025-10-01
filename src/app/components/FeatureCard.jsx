@@ -5,7 +5,7 @@ export default function FeatureCard({title, description, Icon}){
            <Icon/>
            </div>
             <strong className="text-xl font-semibold mt-4 group-hover:text-[var(--primaryColor)] transition-all duration-400 leading-tight">{title}</strong>
-            <p className="leading-relaxed text-gray-600">{description}</p>
+            <p className="leading-relaxed text-[15px] mt-1 text-gray-600">{description}</p>
         </div>
     )
 }
