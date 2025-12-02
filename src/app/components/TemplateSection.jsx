@@ -17,7 +17,7 @@ export default function TemplateSection(){
         "/templates/cer2.svg",
     ]
     return(
-        <section className="w-full max-w-5xl p-5 bg-gray-100 border border-gray-400 rounded-md self-center">
+        <section id="templateSection" className="w-full max-w-5xl p-5 bg-gray-100 border border-gray-400 rounded-md self-center">
         <p>Choose a Template</p>
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-y-6 md:grid-cols-3 gap-4 place-items-center gap-x-0 mt-5">
        {templatesImgSrc.map((cur, ind)=>{
