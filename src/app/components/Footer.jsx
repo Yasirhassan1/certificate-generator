@@ -1,5 +1,5 @@
 import React from "react";
-import { Links as footerLink } from "/src/app/data/footerLink"; // Named export
+import { Links as footerLink } from "../data/footerLink"; // Named export
 import Link from "next/link";
 export default function Footer() {
   return (
