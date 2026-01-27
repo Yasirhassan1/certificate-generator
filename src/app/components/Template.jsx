@@ -7,7 +7,7 @@ export default function Template({imgSrc}){
     return(
          <Link href={{
             pathname: "/download-certificate",
-            query: {imgSrc: "/templates/cer2.svg"}
+            query: {imgSrc}
          }} className={`cer1 shadow-xl flex flex-col gap-3 w-fit`}>
             <div className="inputsContainerOverlay relative">
             <Image  src={imgSrc} width={300} height={30} alt="template-1"></Image>

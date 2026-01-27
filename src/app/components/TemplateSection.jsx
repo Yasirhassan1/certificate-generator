@@ -10,7 +10,7 @@ export default function TemplateSection(){
     }
     const templatesImgSrc = [
         "/templates/cer2.svg",
-        "/templates/cer2.svg",
+        "/templates/cer3.svg",
         "/templates/cer2.svg",
         "/templates/cer2.svg",
         "/templates/cer2.svg",
