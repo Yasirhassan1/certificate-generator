@@ -5,7 +5,6 @@ export async function POST(req) {
   const resend = new Resend(process.env.RESEND_API_KEY)
   const formData = await req.formData()
 
-  // ✅ Extract fields properly
   const recieverEmail = formData.get('recieverEmail')       // recipient's email
   const recieverName = formData.get('recieverName') || "User"
   const institude = formData.get("institude") || "Your Organization"
@@ -13,11 +12,11 @@ export async function POST(req) {
   const description = formData.get("description")
   const file = formData.get('pdf') // PDF blob/file
 
-  // ✅ Fallback values
+ 
   const finalSubject = subject || `${institude} has sent you a certificate`
   const finalDescription = description || `Dear ${recieverName},<br><br>Congratulations! Please find your certificate attached.`
 
-  // ✅ Error checking
+
   if (!recieverEmail || !file) {
     return Response.json({ success: false, error: "Missing email or PDF file" }, { status: 400 })
   }
@@ -46,7 +45,7 @@ export async function POST(req) {
 
     return Response.json({ success: true, data })
   } catch (error) {
-    console.error("❌ Resend Email Error:", error)
+    console.error("Resend Email Error:", error)
     return Response.json({ success: false, error: error.message }, { status: 500 })
   }
 }
